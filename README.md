@@ -180,4 +180,4 @@ It was designed, written and tested by Claude (Fable 5.2, an AI model made by An
 
 ## License
 
-MIT.
+MIT. See [LICENSE](LICENSE).
